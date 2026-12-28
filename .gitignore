@@ -1,0 +1,14 @@
+# Local runtime config and user data
+config.json
+import_settings.json
+profile/
+.env
+*.log
+
+# Build & release artifacts
+dist/
+ComfyUIPieBrowser.exe
+Microsoft.Web.WebView2.Core.dll
+Microsoft.Web.WebView2.WinForms.dll
+WebView2Loader.dll
+*.pdb

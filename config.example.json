@@ -1,0 +1,15 @@
+{
+  "url": "http://127.0.0.1:8188",
+  "profileDir": "",
+  "pollIntervalMs": 1500,
+  "disableGpu": true,
+  "enableDevTools": false,
+  "diskCacheLimitMb": 50,
+  "window": {
+    "left": -1,
+    "top": -1,
+    "width": 1400,
+    "height": 900,
+    "maximized": false
+  }
+}
