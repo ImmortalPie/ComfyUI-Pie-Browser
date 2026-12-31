@@ -4,6 +4,10 @@ Ultra-lightweight, zero-bloat, zero-VRAM standalone WebView2 browser built stric
 
 > **Why?** Standard browsers (Chrome, Edge, Firefox) routinely reserve 300 MB–1+ GB of GPU VRAM for hardware compositing, tabs, and extensions — VRAM that directly competes with ComfyUI models. `ComfyUI-Pie-Browser` runs your ComfyUI UI in strict software-rendered WebView2 (~0 MB VRAM) with zero browser chrome or background services.
 
+![ComfyUI Pie Browser waiting screen](docs/screenshot.png)
+
+*Zero browser chrome — shows a minimal dark waiting screen when opened before ComfyUI and loads the canvas automatically once the server comes online.*
+
 ## Features
 - **Zero GPU hardware acceleration (~0 MB VRAM):** Launches WebView2 in strict software-only rendering mode (`--disable-gpu`, `--disable-gpu-compositing`, `--disable-gpu-rasterization`, `--disable-accelerated-2d-canvas`, `--disable-webgl`, `--disable-webgl2`).
 - **Zero browser bloat:** No URL bar, no tabs, no sidebar, no Copilot, no extensions, no sync, no autofill, no background services — just your ComfyUI canvas.
